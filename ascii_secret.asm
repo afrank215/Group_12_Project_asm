@@ -2,7 +2,7 @@
 prompt:     .asciiz "Enter password: "
 ok_msg:     .asciiz "\nAccess granted!\n"
 bad_msg:    .asciiz "\nAccess denied.\n"
-full_msg:   .asciiz "Full execution unlocked. Secret flag: FLAG{DEMO_PLAIN}\n"
+full_msg:   .asciiz "Full execution unlocked. War Eagle\n"
 
 # Plaintext secret – VERY easy to see in Ghidra/ImHex
 secret:     .asciiz "sunnyday"
