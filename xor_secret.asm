@@ -4,15 +4,14 @@ ok_msg2:        .asciiz "\nAccess granted!\n"
 bad_msg2:       .asciiz "\nAccess denied.\n"
 full_msg2:      .asciiz "Full execution unlocked. War Eagle\n"
 
-# "sunnyday" XOR 0x55, then a 0 terminator (not XORed)
-# original: s u n n y d a y
-# ASCII:    73 75 6E 6E 79 64 61 79
-# XOR55:    26 20 3B 3B 2C 31 34 2C
+# "weagleweagle" XOR 0x55, then null terminator
 encoded_secret:
-    .byte 0x26, 0x20, 0x3B, 0x3B, 0x2C, 0x31, 0x34, 0x2C, 0x00
+    .byte 0x22, 0x30, 0x34, 0x32, 0x39, 0x30,
+          0x22, 0x30, 0x34, 0x32, 0x39, 0x30, 0x00
+
 
 decoded_secret:
-    .space 16            # enough space for "sunnyday\0"
+    .space 16            # enough space for the password
 
 input_buf2:
     .space 32
