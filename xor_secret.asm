@@ -2,7 +2,7 @@
 prompt2:        .asciiz "Enter password: "
 ok_msg2:        .asciiz "\nAccess granted!\n"
 bad_msg2:       .asciiz "\nAccess denied.\n"
-full_msg2:      .asciiz "Full execution unlocked. Secret flag: FLAG{DEMO_XOR}\n"
+full_msg2:      .asciiz "Full execution unlocked. War Eagle\n"
 
 # "sunnyday" XOR 0x55, then a 0 terminator (not XORed)
 # original: s u n n y d a y
