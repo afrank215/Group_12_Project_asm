@@ -5,7 +5,7 @@ bad_msg:    .asciiz "\nAccess denied.\n"
 full_msg:   .asciiz "Full execution unlocked. War Eagle\n"
 
 # Plaintext secret – VERY easy to see in Ghidra/ImHex
-secret:     .asciiz "sunnyday"
+secret:     .asciiz "password123"
 
 input_buf:  .space 32        # user input buffer
 
