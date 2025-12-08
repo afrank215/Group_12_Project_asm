@@ -2,7 +2,7 @@
 prompt3:        .asciiz "Enter password: " 
 ok_msg3:        .asciiz "\nAccess granted!\n" 
 bad_msg3:       .asciiz "\nAccess denied.\n" 
-full_msg3:      .asciiz "Full execution unlocked. Secret flag: FLAG{DEMO_HASH}\n" 
+full_msg3:      .asciiz "Full execution unlocked. War Eagle\n" 
  
 # Precomputed hash of "sunnyday" with hash = hash*31 + byte 
 stored_hash:    .word   0x995BEF25 
